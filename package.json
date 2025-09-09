@@ -1,0 +1,23 @@
+{
+  "name": "gustavo-personal-site",
+  "version": "1.0.0",
+  "description": "Site pessoal do Gustavo com sistema de banco de dados para contatos",
+  "main": "server-node.js",
+  "scripts": {
+    "start": "node server-node.js",
+    "dev": "nodemon server-node.js"
+  },
+  "keywords": ["personal", "website", "contact", "database"],
+  "author": "Gustavo Gonçales Fernandes",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "sqlite3": "^5.1.6",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
